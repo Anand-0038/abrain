@@ -72,6 +72,8 @@ from .modules.npc_runtime import NpcRuntime
 from .modules.session_runtime import SessionRuntime, SessionRuntimeError
 from .modules.tasks import AgentTask, TaskRuntime, TaskRuntimeError, new_task
 
+import utils.transport
+import utils.session
 _MAX_IN_PROCESS_EVENTS = 500
 
 
